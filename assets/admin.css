@@ -1,0 +1,37 @@
+.relinkly h1 .dashicons { font-size: 28px; width: 28px; height: 28px; vertical-align: middle; color: #2563eb; }
+.relinkly-cards { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.relinkly-card { display: flex; flex-direction: column; min-width: 150px; padding: 14px 18px; background: #fff; border: 1px solid #dcdcde; border-left-width: 4px; border-radius: 4px; text-decoration: none; color: #1d2327; }
+.relinkly-card:hover, .relinkly-card:focus { border-color: #2563eb; color: #1d2327; }
+.relinkly-card-n { font-size: 28px; font-weight: 600; line-height: 1.2; }
+.relinkly-card-l { color: #50575e; }
+.relinkly-card-broken { border-left-color: #d63638; }
+.relinkly-card-redirect { border-left-color: #dba617; }
+.relinkly-card-unverifiable { border-left-color: #8c8f94; }
+.relinkly-card-ok { border-left-color: #00a32a; }
+.relinkly-scanbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 12px; }
+.relinkly-progress { color: #50575e; margin-left: 6px; }
+.relinkly-url { word-break: break-all; font-weight: 600; }
+.relinkly-final, .relinkly-error, .relinkly-suggest, .relinkly-note, .relinkly-anchor { font-size: 12px; color: #50575e; word-break: break-all; }
+.relinkly-error { color: #b32d2e; }
+.relinkly-suggest { color: #1e6b31; }
+.relinkly-badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; background: #f0f0f1; color: #1d2327; }
+.relinkly-broken { background: #fcf0f1; color: #8a2424; }
+.relinkly-suspect { background: #fcf9e8; color: #6b4e00; }
+.relinkly-redirect { background: #fcf9e8; color: #6b4e00; }
+.relinkly-unverifiable { background: #f0f0f1; color: #3c434a; }
+.relinkly-ok { background: #edfaef; color: #1e6b31; }
+.relinkly-sources { margin: 0; }
+.relinkly-sources li { margin: 0 0 4px; }
+.relinkly-kind { font-size: 11px; color: #646970; text-transform: uppercase; letter-spacing: .03em; }
+.relinkly-edit { margin-top: 6px; }
+.relinkly-edit input { max-width: 100%; }
+.relinkly-msg { font-size: 12px; margin-top: 4px; }
+.relinkly-msg.is-ok { color: #1e6b31; }
+.relinkly-msg.is-error { color: #b32d2e; }
+.relinkly .button-link.relinkly-danger { color: #b32d2e; }
+.relinkly tr.relinkly-done { opacity: .6; }
+.relinkly .column-status { width: 14%; }
+.relinkly .column-sources { width: 28%; }
+.relinkly .column-checked { width: 11%; }
+.relinkly-widget { margin: 0; }
+.relinkly-widget li { display: inline-block; margin-right: 16px; }

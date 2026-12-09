@@ -1,0 +1,54 @@
+name: Deploy to WordPress.org
+
+# Runs when you publish a GitHub release (tag like 1.0.0 or v1.0.0),
+# or by hand: Actions -> "Deploy to WordPress.org" -> Run workflow -> enter the version.
+# Needs repository secrets SVN_USERNAME and SVN_PASSWORD (your wordpress.org login)
+# and repository variable WPORG_LIVE = true.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Plugin version to deploy (must match relinkly.php and readme.txt Stable tag)
+        required: true
+        default: 1.0.0
+
+jobs:
+  deploy:
+    if: vars.WPORG_LIVE == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Version from tag or manual input (v1.0.0 -> 1.0.0)
+        env:
+          INPUT_VERSION: ${{ inputs.version }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          V="${INPUT_VERSION:-$TAG}"
+          echo "VERSION=${V#v}" >> "$GITHUB_ENV"
+
+      - name: Check that the tag matches the plugin version
+        run: |
+          grep -q "Version: ${VERSION}$" relinkly.php || { echo "Plugin header Version is not ${VERSION}"; exit 1; }
+          grep -q "Stable tag: ${VERSION}$" readme.txt || { echo "readme.txt Stable tag is not ${VERSION}"; exit 1; }
+
+      - name: Deploy to WordPress.org SVN
+        id: deploy
+        uses: 10up/action-wordpress-plugin-deploy@stable
+        with:
+          generate-zip: true
+        env:
+          # .wordpress-org/ (icons, banners, screenshots) goes to SVN /assets
+          ASSETS_DIR: .wordpress-org
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: relinkly
+          VERSION: ${{ env.VERSION }}
+
+      - name: Attach the ZIP to the GitHub release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" "${{ steps.deploy.outputs.zip-path }}" --clobber

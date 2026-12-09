@@ -1,0 +1,664 @@
+# Copyright (C) 2026 SmartSite.ie
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-09T17:41:47+00:00\n"
+"Project-Id-Version: Relinkly – Broken Link Checker & Fixer 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/relinkly\n"
+"X-Domain: relinkly\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: relinkly.php:3
+msgid "Relinkly – Broken Link Checker & Fixer"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: relinkly.php:4
+#: relinkly.php:8
+msgid "https://smartsite.ie/"
+msgstr ""
+
+#. Description of the plugin
+#: relinkly.php:5
+msgid "Lightweight broken link checker that runs on your own server: finds broken links, broken images and redirects in your content and menus, and lets you fix them in one click. No account, no cloud."
+msgstr ""
+
+#. Author of the plugin
+#: relinkly.php:7
+msgid "SmartSite.ie"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:23
+#: includes/class-relinkly-admin.php:35
+msgid "Broken links"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:36
+msgid "Relinkly"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:56
+msgid "Working…"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:57
+msgid "Checking links…"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:58
+msgid "Reading your content…"
+msgstr ""
+
+#. translators: %d: number of links left to check.
+#: includes/class-relinkly-admin.php:60
+#, php-format
+msgid "%d links left to check"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:61
+msgid "Done. Reloading…"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:62
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:63
+msgid "Remove this link from every post that uses it? The text stays; a revision is saved so you can restore it."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:64
+msgid "Re-read all content and check every link again? This runs in the background and may take a while on large sites."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:74
+msgid "Links per page"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:90
+#: includes/class-relinkly-admin.php:311
+#: includes/class-relinkly-admin.php:357
+#: includes/class-relinkly-ajax.php:19
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:126
+msgid "Relinkly – Broken links"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:130
+msgid "Links"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:130
+msgid "Settings"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:130
+msgid "Fix history"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:152
+msgid "Settings saved. A new scan has started in the background."
+msgstr ""
+
+#. translators: 1: links processed, 2: links that could not be processed.
+#: includes/class-relinkly-admin.php:158
+#, php-format
+msgid "Done: %1$d link(s). Not possible: %2$d."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:163
+msgid "WP-Cron is disabled on this site (DISABLE_WP_CRON). Background checks run only if your server runs wp-cron.php on a schedule. You can always use \"Check now\"."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:175
+#: includes/class-relinkly-links.php:17
+msgid "Broken"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:176
+#: includes/class-relinkly-links.php:18
+msgid "Redirects"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:177
+#: includes/class-relinkly-links.php:20
+msgid "Could not verify"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:178
+#: includes/class-relinkly-links.php:21
+msgid "Working"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:192
+msgid "Check now"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:193
+msgid "Full rescan"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:197
+msgid "Export CSV"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:202
+msgid "Reading content in the background…"
+msgstr ""
+
+#. translators: %d: number of links waiting.
+#: includes/class-relinkly-admin.php:207
+#, php-format
+msgid "%d link waiting to be checked."
+msgid_plural "%d links waiting to be checked."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: time difference.
+#: includes/class-relinkly-admin.php:211
+#, php-format
+msgid "Last check: %s ago."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:213
+msgid "Not checked yet."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:224
+msgid "Search URLs"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:228
+msgid "Links are checked from your own server. A link is marked broken only after it fails twice, at least 30 minutes apart. \"Could not verify\" means the other site blocks automated checks (for example with a login or bot protection), so open it yourself before you change anything."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:239
+msgid "Content to scan"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:251
+msgid "Custom links in navigation menus"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:252
+msgid "Only published content is scanned."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:255
+msgid "What to check"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:256
+msgid "Internal links (to this site)"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:257
+msgid "External links (to other sites)"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:258
+msgid "Images (broken image sources)"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:261
+msgid "Exclude URLs"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:263
+msgid "One per line. A URL is skipped if it contains the text; * is a wildcard. Example: example.com/affiliate/*"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:265
+msgid "Recheck working links every"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:266
+msgid "days"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:269
+msgid "Server load"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:272
+msgid "Links checked per run (about one run per minute while work is waiting):"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:274
+msgid "Timeout per request:"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:276
+msgid "seconds"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:278
+msgid "Each run stops after about 20 seconds, and contacts the same external site at most 3 times per run."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:280
+msgid "Broken links on your site"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:281
+msgid "Add rel=\"nofollow\" to confirmed broken links for visitors and search engines"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:282
+msgid "Show confirmed broken links with a line through them"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:283
+msgid "Off by default. Only changes the page sent to visitors, never your saved content."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:286
+msgid "Weekly e-mail"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:287
+msgid "Send a weekly summary when broken links are found"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:290
+msgid "Send to:"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:296
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:326
+msgid "No fixes yet. Every change you make from Relinkly is listed here."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:329
+msgid "Posts are saved with a revision, so you can restore the previous version from the post editor (Revisions)."
+msgstr ""
+
+#: includes/class-relinkly-admin.php:330
+msgid "When"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:330
+msgid "Action"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:330
+msgid "Where"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:330
+msgid "Old URL"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:330
+#: includes/class-relinkly-list-table.php:209
+msgid "New URL"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:330
+msgid "By"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:333
+#: includes/class-relinkly-list-table.php:240
+msgid "Navigation menu"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:337
+msgid "Link removed"
+msgstr ""
+
+#: includes/class-relinkly-admin.php:337
+msgid "URL changed"
+msgstr ""
+
+#: includes/class-relinkly-ajax.php:50
+msgid "This link no longer exists. Reload the page."
+msgstr ""
+
+#. translators: %s: link status, e.g. "Working".
+#: includes/class-relinkly-ajax.php:77
+#, php-format
+msgid "Checked: %s"
+msgstr ""
+
+#: includes/class-relinkly-ajax.php:83
+msgid "Dismissed."
+msgstr ""
+
+#: includes/class-relinkly-ajax.php:83
+msgid "Restored."
+msgstr ""
+
+#: includes/class-relinkly-ajax.php:91
+msgid "There is no redirect target for this link."
+msgstr ""
+
+#: includes/class-relinkly-ajax.php:98
+msgid "No matching page found."
+msgstr ""
+
+#: includes/class-relinkly-ajax.php:104
+msgid "Enter a valid URL, for example https://example.com/page/ or /page/."
+msgstr ""
+
+#: includes/class-relinkly-ajax.php:108
+msgid "Unknown action."
+msgstr ""
+
+#: includes/class-relinkly-ajax.php:128
+msgid "Nothing was changed. The content may have been edited in the meantime; run a new scan."
+msgstr ""
+
+#. translators: 1: number of places fixed, 2: number of places skipped.
+#: includes/class-relinkly-ajax.php:132
+#, php-format
+msgid "Fixed in %1$d place(s), %2$d skipped (no permission, or a menu item cannot be unlinked)."
+msgstr ""
+
+#. translators: %d: number of posts or menu items changed.
+#: includes/class-relinkly-ajax.php:135
+#, php-format
+msgid "Fixed in %d place. A revision was saved."
+msgid_plural "Fixed in %d places. Revisions were saved."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-relinkly-checker.php:142
+msgid "Too many redirects."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:142
+msgid "Redirect without a target address."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:147
+msgid "The page redirects to itself."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:172
+#: includes/class-relinkly-checker.php:200
+msgid "The domain could not be found (DNS)."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:175
+msgid "The address points to a private or reserved network, so it was not checked."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:185
+msgid "Redirects to a login page."
+msgstr ""
+
+#. translators: %d: seconds.
+#: includes/class-relinkly-checker.php:198
+#, php-format
+msgid "No response within %d seconds (timeout)."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:202
+msgid "SSL certificate problem on the linked site."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:244
+msgid "No response from the server."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:245
+msgid "Bad request (400)."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:246
+msgid "Login required (401)."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:247
+msgid "The site refused automated checks (403). Open the link to verify it."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:248
+msgid "Page not found (404)."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:249
+msgid "The site refused automated checks (406)."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:250
+msgid "Page removed permanently (410)."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:251
+msgid "Too many requests (429). The site limits automated checks."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:252
+msgid "Server error (500)."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:253
+msgid "Bad gateway (502)."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:254
+msgid "Service unavailable (503)."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:255
+msgid "Gateway timeout (504)."
+msgstr ""
+
+#: includes/class-relinkly-checker.php:256
+msgid "The site refused automated checks (999)."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-relinkly-checker.php:262
+#, php-format
+msgid "HTTP status %d."
+msgstr ""
+
+#: includes/class-relinkly-links.php:19
+msgid "Rechecking"
+msgstr ""
+
+#: includes/class-relinkly-links.php:22
+msgid "Not checked yet"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:38
+msgid "URL"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:39
+msgid "Status"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:40
+msgid "Used in"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:41
+msgid "Last checked"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:56
+#: includes/class-relinkly-list-table.php:201
+msgid "Restore"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:57
+#: includes/class-relinkly-list-table.php:61
+#: includes/class-relinkly-list-table.php:199
+msgid "Check again"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:62
+msgid "Update redirects to the final URL"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:63
+msgid "Remove link (keep text)"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:64
+#: includes/class-relinkly-list-table.php:203
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:78
+msgid "All"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:94
+msgid "Dismissed"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:107
+msgid "Filter by link type"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:109
+msgid "Internal and external"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:109
+msgid "Internal links"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:109
+msgid "External links"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:113
+msgid "Filter"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:145
+msgid "No links found yet. Click \"Check now\" to scan your content."
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:147
+msgid "No broken links found. 🎉"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:149
+msgid "No links in this view."
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:180
+msgid "Suggested replacement:"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:191
+msgid "Edit URL"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:193
+msgid "Use final URL"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:196
+msgid "Use suggestion"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:198
+msgid "Unlink"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:211
+msgid "Replace everywhere"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:212
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:225
+msgid "Failed once. Checked again shortly before it is marked broken."
+msgstr ""
+
+#. translators: %s: response time in seconds.
+#: includes/class-relinkly-list-table.php:229
+#, php-format
+msgid "%s s"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:244
+msgid "(no title)"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:247
+msgid "Image"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:247
+msgid "Menu item"
+msgstr ""
+
+#: includes/class-relinkly-list-table.php:247
+msgid "Link"
+msgstr ""
+
+#. translators: %d: number of other places.
+#: includes/class-relinkly-list-table.php:259
+#, php-format
+msgid "and %d more"
+msgstr ""
+
+#. translators: %s: time difference, e.g. "5 mins".
+#: includes/class-relinkly-list-table.php:270
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/class-relinkly-notify.php:19
+msgid "Broken links (Relinkly)"
+msgstr ""
+
+#: includes/class-relinkly-notify.php:31
+msgid "broken"
+msgstr ""
+
+#: includes/class-relinkly-notify.php:37
+msgid "redirects"
+msgstr ""
+
+#: includes/class-relinkly-notify.php:43
+msgid "could not verify"
+msgstr ""
+
+#: includes/class-relinkly-notify.php:45
+msgid "links tracked"
+msgstr ""
+
+#: includes/class-relinkly-notify.php:48
+msgid "A scan is in progress in the background."
+msgstr ""
+
+#. translators: 1: number of broken links, 2: site name.
+#: includes/class-relinkly-notify.php:66
+#, php-format
+msgid "%1$d broken link on %2$s"
+msgid_plural "%1$d broken links on %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-relinkly-notify.php:72
+msgid "Fix them here:"
+msgstr ""
+
+#: includes/class-relinkly-notify.php:73
+msgid "You get this e-mail because the weekly summary is on in Relinkly settings."
+msgstr ""
